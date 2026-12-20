@@ -46,3 +46,7 @@ A saida esperada seria ele identificando a linha e explicando a vulnerabilidade 
 Agora devemos mandar uma nova instrução:
 O arquivo app.py foi atualizado. Faça um nova varredura e me confirme se a vulnerabilidade de sql injection foi retirada.
 
+
+
+Na parte de skill, devemos criar um nova arquivo chamado "vulnerability-analysis"
+dentro dele criamos skilol.md e readme.md
