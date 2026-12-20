@@ -34,7 +34,15 @@ no terminal digitamos:
 
 hermes
 
-e mandamos as seguintes instruções:
+
+> devemos abrir um novo terminal dentro do projeto e mandamos as seguintes instruções:
 
 
 Atue como um Especialista em AppSec. Leia o arquivo app.py nesta pasta. Identifique se existe alguma vulnerabilidade crítica, explique como um atacante poderia explorá-la, cite a técnica correspondente no MITRE ATT&CK e reescreva o código corrigindo a falha de forma segura.
+
+A saida esperada seria ele identificando a linha e explicando a vulnerabilidade e tambem um codigo corrigido.
+
+
+Agora devemos mandar uma nova instrução:
+O arquivo app.py foi atualizado. Faça um nova varredura e me confirme se a vulnerabilidade de sql injection foi retirada.
+
